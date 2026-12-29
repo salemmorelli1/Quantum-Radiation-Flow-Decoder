@@ -15,6 +15,35 @@ conditional scrambling channel, a conditional RealNVP model, maximum-likelihood
 and variational objectives, exact sample-wise log-density accounting, Monte Carlo
 entropy estimation, and paired post-Page state-recovery diagnostics.
 
+## Nintendo Switch Pro
+
+[Open the interactive lab](https://salemmorelli1.github.io/Quantum-Radiation-Flow-Decoder/) in a browser. Connect a controller over Bluetooth or a USB data cable, focus the tab, then press and release a button. Press **+** to bring the lab into view. Use **−** or the controller icon to open settings.
+
+| Switch Pro | Browser lab |
+| --- | --- |
+| D-pad up / down | Select a parameter |
+| D-pad left / right | Adjust the selected parameter by one step |
+| Press left stick | Scroll to the selected parameter |
+| A / B | Play or pause evaporation / return the lens to its starting point |
+| X / Y | Find the strongest visible signal / trigger the illustrative decode pulse |
+| Left stick | Move the cyan lens |
+| Right stick | Scrub time horizontally or scroll the page vertically |
+| L / R | Cycle through Early, Page time and Late |
+| ZL / ZR | Move back or forward by 1% of the timeline. Hold to repeat. |
+| Press right stick | Reset time and lens position |
+
+Adjust toy qubit count, scramble strength, visibility width and flow depth. The pulse and lens only affect the browser illustration.
+
+If A and B are reversed, change **Button layout**. For raw input, verify the live indicators and remap individual bindings. Rest both sticks before selecting **Center sticks**. Increase **Dead zone** if drift remains. Preferences are local to this browser and lab. Opening settings, disconnecting or hiding the tab pauses controller playback.
+
+To run the optional [controller checks](tests/test_controller.py) in Git Bash, install Playwright in a development environment. The test uses simulated Gamepad API inputs.
+
+~~~bash
+python -m pip install playwright
+python -m playwright install chromium
+LAB_BROWSER_TESTS=1 python tests/test_controller.py -v
+~~~
+
 ## Scientific boundary
 
 This project distinguishes three quantities that are often conflated:
